@@ -84,6 +84,11 @@ Localize o arquivo `.uproject` na pasta principal e abra utilizando o Unreal Eng
 
 ### Desenvolvido com Unreal Engine 5
 
-**Loopi Games - Um Projeto para o <a href="https://adesampa.com.br/hubsampagames/" target="_blank">Hub Sampa Games</a>**
+<h3>
+  Loopi Games - Um Projeto para o
+  <a href="https://adesampa.com.br/hubsampagames/" target="_blank" rel="noopener noreferrer">
+    Hub Sampa Games
+  </a>
+</h3>
 
 </div>
