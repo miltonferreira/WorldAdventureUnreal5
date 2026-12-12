@@ -2,7 +2,7 @@
 
 # 🎮 WORLD ADVENTURE - UNREAL 5.7.4
 
-### Um projeto Unreal 5 para o curso de desenvolvimento de games [HUB SAMPA GAMES](https://adesampa.com.br/hubsampagames/).
+### Um projeto Unreal 5 para o curso de desenvolvimento de games <a href="https://adesampa.com.br/hubsampagames/" target="_blank">HUB SAMPA GAMES</a>.
 
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-5-313131?style=for-the-badge&logo=unrealengine)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
@@ -84,6 +84,6 @@ Localize o arquivo `.uproject` na pasta principal e abra utilizando o Unreal Eng
 
 ### Desenvolvido com Unreal Engine 5
 
-**Loopi Games - Um Projeto para o [Hub Sampa Games](https://adesampa.com.br/hubsampagames/)**
+**Loopi Games - Um Projeto para o <a href="https://adesampa.com.br/hubsampagames/" target="_blank">Hub Sampa Games</a>**
 
 </div>
