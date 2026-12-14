@@ -22,6 +22,8 @@ Você consegue mexer nos objetos em cena, explorar o level feito e modificar do 
 
 Telas de Menu Inicial, Pause e Game Over.
 
+Link para baixar game no Itch.io: https://loopigames.itch.io/world-adventure-unreal-574
+
 ---
 
 ⭐⭐⭐ Se gostou do projeto, considere deixar uma estrela no repositório! ⭐⭐⭐
